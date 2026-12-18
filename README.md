@@ -63,11 +63,14 @@ Product Engineer / Systems Engineer × DJ / Trackmaker<br>
 
 | リポジトリ | 内容 | 使っている技術 |
 | --- | --- | --- |
-| [Memoriq](https://github.com/bassmicrobe/Memoriq) | Mac のメモリ使用量を見える化し、許可した未使用タブを休止するメニューバーアプリと Chrome 拡張 | <img src="https://skillicons.dev/icons?i=swift,js,apple" height="28" alt="Swift, JavaScript, macOS"> |
+| [Memoriq](https://github.com/bassmicrobe/Memoriq) | Mac のメモリ使用量を見せ、未使用タブを休止するメニューバーアプリと Chrome 拡張 | <img src="https://skillicons.dev/icons?i=swift,js,apple" height="28" alt="Swift, JavaScript, macOS"> |
 | [PortLens](https://github.com/bassmicrobe/PortLens) | USB・Thunderbolt／USB4 機器やハブのつながりを図と一覧で見せる macOS アプリ | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> |
 | [SampleGlide](https://github.com/bassmicrobe/sampleglide-public) | Mac や NAS のサウンドサンプルを検索・試聴・整理して DAW に渡す macOS アプリ | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> |
+| [PluginPorter](https://github.com/bassmicrobe/PluginPorter) | Mac 間で AU・VST・VST3 プラグインとプリセットを移行する macOS アプリ | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> |
+| [PluginAuthDeck](https://github.com/bassmicrobe/PluginAuthDeck) | DAW なしでプラグインの認証画面を開き、未認証の製品を洗い出す macOS アプリ | <img src="https://skillicons.dev/icons?i=swift,cpp,py,cmake,apple" height="28" alt="Swift, C++, Python, CMake, macOS"> <img src="https://img.shields.io/badge/JUCE-8DC63F?style=flat-square&logo=juce&logoColor=black" height="20" alt="JUCE"> |
+| [SnipWave](https://github.com/bassmicrobe/SnipWave) | PC で鳴った音を遡って取り込み、WAV に切り出す常駐アプリ | <img src="https://skillicons.dev/icons?i=rust,githubactions,apple,windows,linux" height="28" alt="Rust, GitHub Actions, macOS, Windows, Linux"> |
 | [ableton_todo](https://github.com/bassmicrobe/ableton_todo) | Ableton Live のトラックごとにメモと TODO を残す拡張機能（SQLite に保存） | <img src="https://skillicons.dev/icons?i=ableton,ts,sqlite" height="28" alt="Ableton Live, TypeScript, SQLite"> |
-| [RunMeter](https://github.com/bassmicrobe/RunMeter) | Codex・Claude の利用率やリセット日時を端末内で確認するダッシュボード（Web／Windows） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,powershell,windows" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, PowerShell, Windows"> |
+| [RunMeter](https://github.com/bassmicrobe/RunMeter) | Codex・Claude の利用率とリセット日時を確認するダッシュボード | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,powershell,windows" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, PowerShell, Windows"> |
 | [ezcsv](https://github.com/bassmicrobe/csv_converter) | ブラウザの中で CSV を編集・検索・変換するツール。UTF-8／Shift_JIS に対応 | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vitest,vercel" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, Vitest, Vercel"> |
 | [DriveScope](https://github.com/bassmicrobe/DriveScope) | ドライブ容量をカテゴリ別に見せる、インストール不要の Windows アプリ | <img src="https://skillicons.dev/icons?i=cs,powershell,windows" height="28" alt="C#, PowerShell, Windows"> |
 | [PoseAnchor](https://github.com/bassmicrobe/PoseAnchor) | SteamVR の Vive Tracker 向け、トラッキング補助の実験的ドライバ | <img src="https://skillicons.dev/icons?i=cpp,cmake,windows" height="28" alt="C++, CMake, Windows"> |
@@ -77,9 +80,11 @@ Product Engineer / Systems Engineer × DJ / Trackmaker<br>
 
 | リポジトリ | 内容 | 使っている技術 |
 | --- | --- | --- |
-| [LayerLab](https://github.com/bassmicrobe/LayerLab) | 音源をパートごとに分離し、コード進行の解析・MIDI 出力もできるローカルアプリ（StemDeck の非公式 fork） | <img src="https://skillicons.dev/icons?i=py,rust" height="28" alt="Python, Rust"> |
-| [alive-for-mac](https://github.com/bassmicrobe/alive-for-mac) | Ableton Live のプロジェクト・プラグイン・サンプルを整理する「Alive」の macOS 移植版 | <img src="https://skillicons.dev/icons?i=swift,apple,ableton" height="28" alt="Swift, macOS, Ableton Live"> |
+| [LayerLab](https://github.com/bassmicrobe/LayerLab) | 音源のパート分離・コード解析・MIDI 出力ができるローカルアプリ（StemDeck の fork） | <img src="https://skillicons.dev/icons?i=py,rust" height="28" alt="Python, Rust"> |
+| [alive-for-mac](https://github.com/bassmicrobe/alive-for-mac) | Ableton Live の素材を整理する「Alive」の macOS 移植版 | <img src="https://skillicons.dev/icons?i=swift,apple,ableton" height="28" alt="Swift, macOS, Ableton Live"> |
 | [LESforMacOSCustom](https://github.com/bassmicrobe/LESforMacOSCustom) | Ableton Live の操作を速くする「Live Enhancement Suite」のカスタム版 | <img src="https://skillicons.dev/icons?i=lua,apple,ableton" height="28" alt="Lua, macOS, Ableton Live"> |
+| [access-virus-ti-revive](https://github.com/bassmicrobe/access-virus-ti-revive) | Access Virus TI を Apple Silicon Mac で使う「TI Revive」の派生版 | <img src="https://skillicons.dev/icons?i=cpp,cmake,apple" height="28" alt="C++, CMake, macOS"> <img src="https://img.shields.io/badge/JUCE-8DC63F?style=flat-square&logo=juce&logoColor=black" height="20" alt="JUCE"> |
+| [Strata-Managed-Models](https://github.com/bassmicrobe/Strata-Managed-Models) | ローカル LLM と API モデルを切り替えて使える「Strata」の Windows 版 | <img src="https://skillicons.dev/icons?i=cpp,rust,nodejs,windows" height="28" alt="C++, Rust, Node.js, Windows"> |
 | [muscriptor_fork](https://github.com/bassmicrobe/muscriptor_fork) | 音源から楽器ごとのノートを推定して MIDI にする採譜ツール | <img src="https://skillicons.dev/icons?i=py,ts,docker" height="28" alt="Python, TypeScript, Docker"> |
 
 </details>
@@ -90,14 +95,23 @@ Product Engineer / Systems Engineer × DJ / Trackmaker<br>
 
 | プロダクト | 内容 | 使っている技術 |
 | --- | --- | --- |
-| **[StageFlow](https://stage-flow.net/)** | ライブハウス・イベント会場向けの運営クラウド。スケジュール・顧客・請求書・公開サイトへの配信をまとめて管理（Expo／React Native のアプリ、MCP 連携つき） | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,nginx,docker" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker"> |
-| **[SprintLog](https://sprintlog.jp/)** | 受託チームと顧客のためのプロジェクト管理 SaaS。社内のワークスペースと顧客ポータルを分け、課題・カンバン・ガント・変更依頼・請求までを扱う（Expo／React Native のアプリつき） | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,ts,postgres,redis,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, TypeScript, PostgreSQL, Redis, Nginx, Docker"> |
-| **KNOWRAIL** | 「AIが変わっても、知識はつづく。」知識・出典・版履歴・作業の引継ぎをまとめ、MCP で AI につなぐナレッジワークスペース | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,go,py,ts,postgres,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, Go, Python, TypeScript, PostgreSQL, Nginx, Docker"> |
+| **[StageFlow](https://stage-flow.net/)** | ライブハウス・イベント会場向けの運営クラウド。スケジュール・顧客・請求をまとめて管理 | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,nginx,docker" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker"> |
+| **[StageFlow マップ](https://map.stage-flow.net/)** | 全国のライブハウス・クラブ・DJ バーを地図から探せるサービス | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,postgres" height="28" alt="Next.js, React, TypeScript, PostgreSQL"> |
+| **[SprintLog](https://sprintlog.jp/)** | 受託チームと顧客のためのプロジェクト管理 SaaS。課題から変更依頼・請求まで扱う | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,ts,postgres,redis,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, TypeScript, PostgreSQL, Redis, Nginx, Docker"> |
+| **KNOWRAIL** | 知識・出典・作業の引継ぎをまとめ、MCP で AI につなぐナレッジワークスペース | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,go,py,ts,postgres,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, Go, Python, TypeScript, PostgreSQL, Nginx, Docker"> |
 | **ReSeek** | 予約の受付から管理までをまとめる予約管理 SaaS | <img src="https://skillicons.dev/icons?i=nextjs,laravel,php,ts" height="28" alt="Next.js, Laravel, PHP, TypeScript"> |
 | **Remote Worker** | リモートワーカー向けの勤怠管理と請求書発行の SaaS | <img src="https://skillicons.dev/icons?i=nextjs,laravel,mysql,redis,aws,docker" height="28" alt="Next.js, Laravel, MySQL, Redis, AWS, Docker"> |
-| **Plugpedia** | VST／オーディオプラグインを調べる百科事典（Hono・Turso・Drizzle ORM） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,supabase,vercel" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, Supabase, Vercel"> |
-| **[Yureal](https://yureal.jp/)** | 日本周辺の地震の発生頻度と傾向をリアルタイムで監視する Web サービス。気象庁・USGS のデータから、頻度のダッシュボードや 2D／3D の地図を出す（Hono・Drizzle ORM） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,nginx,docker,cloudflare" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker, Cloudflare"> |
-| **[creators.work](https://creators.work/)** | 同人サークルや個人クリエイター向けに、制作の進行・頒布・在庫・売上・経費・ポートフォリオをまとめて扱うプラットフォーム | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,redis,nginx,docker,aws" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Redis, Nginx, Docker, AWS"> |
+| **Plugpedia** | オーディオプラグインを調べる百科事典 | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vercel" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, Vercel"> <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" height="20" alt="Hono"> <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" height="20" alt="Turso"> <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" height="20" alt="Drizzle ORM"> |
+| **[Yureal](https://yureal.jp/)** | 日本周辺の地震の頻度と傾向を、ダッシュボードと 2D／3D 地図で監視する Web サービス | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,nginx,docker,cloudflare" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker, Cloudflare"> |
+| **[creators.work](https://creators.work/)** | 同人サークル・個人クリエイターの制作・頒布・売上をまとめて扱うプラットフォーム | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,redis,nginx,docker,aws" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Redis, Nginx, Docker, AWS"> |
+| **Monitoring** | Web システムの死活・SSL 証明書を監視し、インシデントを通知するサービス | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,go" height="28" alt="Next.js, React, TypeScript, Go"> |
+| **[DECKFLOW](https://deckflow-five.vercel.app/)** | ブラウザで 2 デッキの DJ プレイができる Web アプリ。MIDI 操作と rekordbox 取り込みに対応 | <img src="https://skillicons.dev/icons?i=js,html,css" height="28" alt="JavaScript, HTML, CSS"> |
+| **[Curse Voice](https://cursevoice-eight.vercel.app/)** | 呪霊のような声をつくるリアルタイムボイスチェンジャー。Discord・VRChat で使える | <img src="https://skillicons.dev/icons?i=ts,windows" height="28" alt="TypeScript, Windows"> |
+| **[VRM Photo Studio](https://vrm-photo-studio.vercel.app/)** | VRM アバターのポーズや照明を整えて写真を撮るブラウザアプリ | <img src="https://skillicons.dev/icons?i=ts,unity" height="28" alt="TypeScript, Unity"> |
+| **CueFrame** | 音に合わせて映像をつなぐ、ミュージックビデオ自動編集の macOS アプリ | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> |
+| **MacFleet** | Tailscale・画面共有・SSH で複数の Mac を扱うダッシュボード | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" height="20" alt="Tailscale"> |
+| **SIGNAL RIOT** | 音をスクラッチし、押している間だけエフェクトをかける AU／VST3 プラグイン（試作版） | <img src="https://skillicons.dev/icons?i=cpp,apple" height="28" alt="C++, macOS"> <img src="https://img.shields.io/badge/JUCE-8DC63F?style=flat-square&logo=juce&logoColor=black" height="20" alt="JUCE"> |
+| **harmonia** | 歌や楽器をノート単位でピッチ・タイミング編集する AU／VST3 プラグイン・単体アプリ | <img src="https://skillicons.dev/icons?i=cpp,apple" height="28" alt="C++, macOS"> |
 | **FreqFrame** | DJ・音楽クリエイター向けの音楽ビジュアライザー | <img src="https://skillicons.dev/icons?i=electron,react,unity,cs" height="28" alt="Electron, React, Unity, C#"> |
 
 ## Activities
