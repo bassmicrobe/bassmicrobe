@@ -96,6 +96,7 @@ Product Engineer / Systems Engineer × DJ / Trackmaker<br>
 | プロダクト | 内容 | 使っている技術 |
 | --- | --- | --- |
 | **[StageFlow](https://stage-flow.net/)** | ライブハウス・イベント会場向けの運営クラウド。スケジュール・顧客・請求書・公開サイトへの配信をまとめて管理（Expo／React Native のアプリ、MCP 連携つき） | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,nginx,docker" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker"> |
+| **[StageFlow マップ](https://map.stage-flow.net/)** | 全国のライブハウス・クラブ・DJ バー・イベント会場を、地図と一覧から探せるサービス（MapLibre GL・PMTiles） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,postgres" height="28" alt="Next.js, React, TypeScript, PostgreSQL"> |
 | **[SprintLog](https://sprintlog.jp/)** | 受託チームと顧客のためのプロジェクト管理 SaaS。社内のワークスペースと顧客ポータルを分け、課題・カンバン・ガント・変更依頼・請求までを扱う（Expo／React Native のアプリつき） | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,ts,postgres,redis,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, TypeScript, PostgreSQL, Redis, Nginx, Docker"> |
 | **KNOWRAIL** | 「AIが変わっても、知識はつづく。」知識・出典・版履歴・作業の引継ぎをまとめ、MCP で AI につなぐナレッジワークスペース | <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,php,go,py,ts,postgres,nginx,docker" height="28" alt="Next.js, React, Laravel, PHP, Go, Python, TypeScript, PostgreSQL, Nginx, Docker"> |
 | **ReSeek** | 予約の受付から管理までをまとめる予約管理 SaaS | <img src="https://skillicons.dev/icons?i=nextjs,laravel,php,ts" height="28" alt="Next.js, Laravel, PHP, TypeScript"> |
@@ -103,6 +104,14 @@ Product Engineer / Systems Engineer × DJ / Trackmaker<br>
 | **Plugpedia** | VST／オーディオプラグインを調べる百科事典（Hono・Turso・Drizzle ORM） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,supabase,vercel" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, Supabase, Vercel"> |
 | **[Yureal](https://yureal.jp/)** | 日本周辺の地震の発生頻度と傾向をリアルタイムで監視する Web サービス。気象庁・USGS のデータから、頻度のダッシュボードや 2D／3D の地図を出す（Hono・Drizzle ORM） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,nginx,docker,cloudflare" height="28" alt="Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Nginx, Docker, Cloudflare"> |
 | **[creators.work](https://creators.work/)** | 同人サークルや個人クリエイター向けに、制作の進行・頒布・在庫・売上・経費・ポートフォリオをまとめて扱うプラットフォーム | <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,tailwind,postgres,redis,nginx,docker,aws" height="28" alt="Laravel, PHP, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Redis, Nginx, Docker, AWS"> |
+| **Monitoring** | 複数組織の Web システムを監視するマルチテナント型サービス。HTTP 応答・SSL 証明書のチェック、インシデント管理、メール通知（Next.js のダッシュボードと Go の API・監視ワーカー） | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,go" height="28" alt="Next.js, React, TypeScript, Go"> |
+| **DECKFLOW** | ローカル音源の管理・BPM 解析・2 デッキの DJ プレイをブラウザで。タッチ／MIDI 操作、rekordbox ライブラリの取り込み、オフライン利用に対応する Web アプリ（PWA） | <img src="https://skillicons.dev/icons?i=js,html,css" height="28" alt="JavaScript, HTML, CSS"> |
+| **Curse Voice** | 呪霊のような声をつくるリアルタイムボイスチェンジャー。ピッチ／フォルマント・LFO・ノイズ抑制・声向け EQ・WAV 録音に対応し、仮想オーディオ出力で Discord・VRChat と連携（Windows 版と Web 版、音声は端末内で処理） | <img src="https://skillicons.dev/icons?i=ts,windows" height="28" alt="TypeScript, Windows"> |
+| **VRM Photo Studio** | VRM アバターのポーズ・表情・照明・背景を調整して写真を書き出すブラウザアプリ。撮影・画像編集・プロジェクト保存を端末内で行い、Unity 用の VRM 変換補助ツールつき | <img src="https://skillicons.dev/icons?i=ts,unity" height="28" alt="TypeScript, Unity"> |
+| **CueFrame** | 「音に合わせて、映像をつなぐ。」オフラインで動く、macOS 用のミュージックビデオ自動編集アプリ | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> |
+| **MacFleet** | Tailscale・画面共有・SSH で複数の Mac をまとめて扱う、macOS ネイティブのダッシュボード | <img src="https://skillicons.dev/icons?i=swift,apple" height="28" alt="Swift, macOS"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" height="20" alt="Tailscale"> |
+| **SIGNAL RIOT** | Mac 用のライブスクラッチ・マルチエフェクトプラグイン（AU／VST3）。円盤で音をスクラッチし、14 種類のエフェクトを押している間だけかける（試作版） | <img src="https://skillicons.dev/icons?i=cpp,apple" height="28" alt="C++, macOS"> <img src="https://img.shields.io/badge/JUCE-8DC63F?style=flat-square&logo=juce&logoColor=black" height="20" alt="JUCE"> |
+| **harmonia** | 録音した歌や楽器をノート単位で解析・編集する macOS 向けの音声編集ツール。ピッチ・フォルマント・音量・タイミングの調整と MIDI 書き出しに対応（AU／VST3 プラグイン・単体アプリ） | <img src="https://skillicons.dev/icons?i=cpp,apple" height="28" alt="C++, macOS"> |
 | **FreqFrame** | DJ・音楽クリエイター向けの音楽ビジュアライザー | <img src="https://skillicons.dev/icons?i=electron,react,unity,cs" height="28" alt="Electron, React, Unity, C#"> |
 
 ## Activities
